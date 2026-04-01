@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ac0b8fb9cbf00d4ab894aeac17cd1ac, type: 3}
+  m_Name: Page_203
+  m_EditorClassIdentifier: 
+  pageIndex: 203
+  textTemplate: "\u305D\u308C\u306F\u305D\u308C\u306F\u7F8E\u3057\u3044\u4E59\u59EB\u69D8\u306B\u3082\u3066\u306A\u3055\u308C\u3066\u3001\u6D66\u5CF6\u592A\u90CE\u306F\u3068\u3066\u3082\u5E78\u305B\u306A\u6642\u9593\u3092\u904E\u3054\u3057\u307E\u3057\u305F\u3002\r\n"
+  toggleWords:
+  - key: unhappy
+    normalText: "\u5E78\u305B\u306A"
+    changedText: "\u4E0D\u5E78\u306A"
+  background: {fileID: 21300000, guid: 5bf399395cbd8c646a64fb95cdf08397, type: 3}
+  backgrounds: []
+  characters:
+  - characterName: 
+    defaultSprite: {fileID: 21300000, guid: a24cf44377a5b6a4ca257f3fd1fbb421, type: 3}
+    variants:
+    - conditions:
+      - key: unhappy
+        requiredValue: 1
+      sprite: {fileID: 21300000, guid: e0ef71668828d78499c4f42646a710d0, type: 3}
+    sortOrder: 0
+  staticCharacters:
+  - sprite: {fileID: 21300000, guid: c36599bf5af603c4ab2fc517b096f956, type: 3}
+    sortOrder: 0
+  - sprite: {fileID: 21300000, guid: 8e628a7d625726844bd216b7e2d786a5, type: 3}
+    sortOrder: 0
+  defaultNextPageIndex: 204
+  useBranchByFlags: 1
+  flagBranches:
+  - conditions:
+    - key: unhappy
+      requiredValue: 1
+    nextPageIndex: 91
+  audioData:
+    overrideBGM: 0
+    bgmClip: {fileID: 0}
+    oneShotSE: {fileID: 0}
+    playSEOnlyOnce: 1
+  enableNonLinkTapEffect: 0

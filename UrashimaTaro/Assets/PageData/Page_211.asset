@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ac0b8fb9cbf00d4ab894aeac17cd1ac, type: 3}
+  m_Name: Page_211
+  m_EditorClassIdentifier: 
+  pageIndex: 211
+  textTemplate: "\u3053\u306E\u30DC\u30BF\u30F3\u3092\u62BC\u3059\u3068\u30B2\u30FC\u30E0{game}\u3067\u3059\u3002\n"
+  toggleWords:
+  - key: game
+    normalText: "\u30AA\u30FC\u30D0\u30FC"
+    changedText: "\u30B9\u30BF\u30FC\u30C8"
+  background: {fileID: 21300000, guid: 15b4b0b3f1079244eba002ba9f67a6fa, type: 3}
+  backgrounds:
+  - key: game
+    normalBackground: {fileID: 0}
+    changedBackground: {fileID: 21300000, guid: ef144938923cda343b862e9a807fd2d1, type: 3}
+  characters:
+  - characterName: 
+    defaultSprite: {fileID: 0}
+    variants:
+    - conditions:
+      - key: game
+        requiredValue: 0
+      - key: clear
+        requiredValue: 0
+      sprite: {fileID: 21300000, guid: 3e8b01a8cb042d349b0589a133204555, type: 3}
+    sortOrder: 1
+  - characterName: 
+    defaultSprite: {fileID: 21300000, guid: 24cfa6758d5a67846999dff6d66fa037, type: 3}
+    variants:
+    - conditions:
+      - key: game
+        requiredValue: 1
+      sprite: {fileID: 21300000, guid: 82a59210b8b99304cb3e15e3ace62a35, type: 3}
+    sortOrder: 2
+  - characterName: 
+    defaultSprite: {fileID: 21300000, guid: 6e63acdc0eebd7b449affd6272b7d170, type: 3}
+    variants:
+    - conditions:
+      - key: game
+        requiredValue: 1
+      - key: clear
+        requiredValue: 0
+      sprite: {fileID: 21300000, guid: 9875ff0284cf64c42be54f2cc8dca4b8, type: 3}
+    - conditions:
+      - key: game
+        requiredValue: 0
+      - key: clear
+        requiredValue: 1
+      sprite: {fileID: 21300000, guid: 2f35b48869a0144439600eff7a35d559, type: 3}
+    sortOrder: 4
+  - characterName: 
+    defaultSprite: {fileID: 0}
+    variants:
+    - conditions:
+      - key: clear
+        requiredValue: 1
+      - key: game
+        requiredValue: 1
+      sprite: {fileID: 21300000, guid: c88bf345468400549a2adf38e07eb115, type: 3}
+    sortOrder: 5
+  - characterName: 
+    defaultSprite: {fileID: 0}
+    variants:
+    - conditions:
+      - key: clear
+        requiredValue: 1
+      - key: game
+        requiredValue: 1
+      sprite: {fileID: 21300000, guid: 82a59210b8b99304cb3e15e3ace62a35, type: 3}
+    sortOrder: 6
+  - characterName: 
+    defaultSprite: {fileID: 0}
+    variants:
+    - conditions:
+      - key: clear
+        requiredValue: 1
+      - key: game
+        requiredValue: 1
+      sprite: {fileID: 21300000, guid: 17e6dde4845aaf44ea817699e71802a7, type: 3}
+    sortOrder: 7
+  staticCharacters: []
+  defaultNextPageIndex: 0
+  useBranchByFlags: 1
+  flagBranches: []
+  audioData:
+    overrideBGM: 1
+    bgmClip: {fileID: 8300000, guid: 7b3657e20f4bbd04788c565da624c9be, type: 3}
+    oneShotSE: {fileID: 0}
+    playSEOnlyOnce: 1
+  enableNonLinkTapEffect: 1

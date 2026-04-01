@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ac0b8fb9cbf00d4ab894aeac17cd1ac, type: 3}
+  m_Name: Page_2
+  m_EditorClassIdentifier: 
+  pageIndex: 2
+  textTemplate: "\u30AB\u30E1\u3092\u52A9\u3051\u305F\u6D66\u5CF6\u592A\u90CE\u306F\u3001\u7ADC\u5BAE\u57CE\u3068\u3044\u3046{mountain}\u306B\u3042\u308B\n{dirty}\u304A\u57CE\u3078\u3068\u62DB\u5F85\u3055\u308C\u307E\u3057\u305F\u3002"
+  toggleWords:
+  - key: dirty
+    normalText: "\u7F8E\u3057\u3044"
+    changedText: "\u6C5A\u3044"
+  - key: mountain
+    normalText: "\u6D77\u306E\u4E2D"
+    changedText: "\u5C71\u306E\u4E0A"
+  background: {fileID: 21300000, guid: 428d273517cdde242b4b7dc71228335c, type: 3}
+  backgrounds:
+  - key: mountain
+    normalBackground: {fileID: 21300000, guid: 428d273517cdde242b4b7dc71228335c, type: 3}
+    changedBackground: {fileID: 21300000, guid: 8429879d9a72e8b47997f52173f9846d, type: 3}
+  characters:
+  - characterName: 
+    defaultSprite: {fileID: 21300000, guid: 9083ec2d105a1e942862eec1ad09cc96, type: 3}
+    variants:
+    - conditions:
+      - key: dirty
+        requiredValue: 1
+      - key: mountain
+        requiredValue: 1
+      sprite: {fileID: 21300000, guid: 1c4d141d97116a84f98e06706b036a41, type: 3}
+    - conditions:
+      - key: dirty
+        requiredValue: 1
+      - key: mountain
+        requiredValue: 0
+      sprite: {fileID: 21300000, guid: ad917bc27e634454d8b626ddcfe04383, type: 3}
+    - conditions:
+      - key: dirty
+        requiredValue: 0
+      - key: mountain
+        requiredValue: 1
+      sprite: {fileID: 21300000, guid: c285a0d1c89f1c74f881c3334e73b232, type: 3}
+    sortOrder: 0
+  staticCharacters:
+  - sprite: {fileID: 21300000, guid: c6df5cdbb46106e479cc68a4f26442ce, type: 3}
+    sortOrder: 0
+  defaultNextPageIndex: 3
+  useBranchByFlags: 1
+  flagBranches:
+  - conditions:
+    - key: mountain
+      requiredValue: 1
+    nextPageIndex: 90
+  - conditions:
+    - key: dirty
+      requiredValue: 1
+    nextPageIndex: 80
+  - conditions:
+    - key: past
+      requiredValue: 1
+    nextPageIndex: 70
+  audioData:
+    overrideBGM: 0
+    bgmClip: {fileID: 0}
+    oneShotSE: {fileID: 0}
+    playSEOnlyOnce: 1
+  enableNonLinkTapEffect: 1
+  nonLinkTapGroupSizes: 

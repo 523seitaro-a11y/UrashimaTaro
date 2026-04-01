@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ac0b8fb9cbf00d4ab894aeac17cd1ac, type: 3}
+  m_Name: Page_80
+  m_EditorClassIdentifier: 
+  pageIndex: 80
+  textTemplate: "\u73FE\u5728\u7ADC\u5BAE\u57CE\u306F\u6383\u9664\u4FC2\u306E\u9B5A\u305F\u3061\u304C\u30B5\u30E1\u3092\u6016\u304C\u3063\u3066\u3044\u308B\u305F\u3081\u3001\u6C5A\u3044\u72B6\u614B\u304C\u7D9A\u3044\u3066\u3044\u308B\u3068\u306E\u3053\u3068\u3060\u3063\u305F\u3002\n\u305D\u308C\u3092\u805E\u3044\u305F\u6D66\u5CF6\u592A\u90CE\u306F\u30B5\u30E1\u9000\u6CBB\u306B\u5411\u304B\u3046\u3053\u3068\u306B\u3057\u307E\u3057\u305F\u3002"
+  toggleWords: []
+  background: {fileID: 21300000, guid: bc55763f6c015ec4c95e3d4b5ecd8906, type: 3}
+  backgrounds: []
+  characters: []
+  staticCharacters: []
+  defaultNextPageIndex: 81
+  useBranchByFlags: 0
+  flagBranches: []
+  audioData:
+    overrideBGM: 0
+    bgmClip: {fileID: 0}
+    oneShotSE: {fileID: 0}
+    playSEOnlyOnce: 1

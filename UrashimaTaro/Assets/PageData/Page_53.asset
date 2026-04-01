@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ac0b8fb9cbf00d4ab894aeac17cd1ac, type: 3}
+  m_Name: Page_53
+  m_EditorClassIdentifier: 
+  pageIndex: 53
+  textTemplate: "\u30A6\u30B5\u30AE\u304C\u76EE\u3092\u899A\u307E\u3059\u3068\u30AB\u30E1\u306F{start}\u306B\u3044\u307E\u3057\u305F\u3002"
+  toggleWords:
+  - key: start
+    normalText: "\u30B4\u30FC\u30EB"
+    changedText: "\u30B9\u30BF\u30FC\u30C8"
+  background: {fileID: 0}
+  backgrounds:
+  - key: start
+    normalBackground: {fileID: 21300000, guid: e657f7044cc85a94783d0d27d80afdbe, type: 3}
+    changedBackground: {fileID: 21300000, guid: acae459dc3fd3a4409b232d75ee9aa11, type: 3}
+  characters: []
+  staticCharacters: []
+  defaultNextPageIndex: 54
+  useBranchByFlags: 1
+  flagBranches:
+  - conditions:
+    - key: start
+      requiredValue: 1
+    nextPageIndex: 55
+  audioData:
+    overrideBGM: 0
+    bgmClip: {fileID: 0}
+    oneShotSE: {fileID: 0}
+    playSEOnlyOnce: 1
